@@ -9,4 +9,4 @@ edition = "2024"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-horizon-mod-api = { path = "../../crates/horizon-mod-api" }
+horizon-mod-api = { path = "../../horizon/crates/horizon-mod-api" }

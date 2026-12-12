@@ -46,9 +46,10 @@ All bindings and options can be customized under **Options -> Controls** and **O
 
 ## Building from Source
 
-Because Horizon mods depend on the local `horizon-mod-api` crate (`path = "../../crates/horizon-mod-api"`), place this repository at `<horizon-checkout>/mods-custom/ipn`:
+Keep this checkout under `mcr/mods/ipn` with Horizon in `mcr/horizon`.
+Use the project's pinned Rust toolchain for the guest and its shared runtime.
 
-```powershell
+```sh
 # Run offline unit tests
 cargo test --offline
 
